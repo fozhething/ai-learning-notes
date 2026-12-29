@@ -1,0 +1,477 @@
+{
+  "levelId": 68,
+  "policy": "full",
+  "seed": 27102455,
+  "result": "fail",
+  "failReason": "stuck-no-move",
+  "failDetail": "no-movable-car",
+  "steps": 75,
+  "moves": 59,
+  "rolesBoarded": 346,
+  "totalRoles": 564,
+  "carsExited": 59,
+  "totalCars": 87,
+  "tools": {
+    "refresh": 3,
+    "sort": 3,
+    "helicopter": 7,
+    "revive": 0
+  },
+  "unlocks": {
+    "share": 1,
+    "ad": 2
+  },
+  "actions": [
+    {
+      "step": 0,
+      "action": "tap",
+      "detail": "c28 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=564[Brown,Brown,Brown] slots=[I:c28 E E E L L L L] cars[b40 g46 d0 m0 p1 e0 x0] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 1,
+      "action": "tap",
+      "detail": "c13 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=560[White,White,White] slots=[I:c13 E E E L L L L] cars[b39 g46 d0 m0 p1 e0 x1] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 2,
+      "action": "tap",
+      "detail": "c15 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=556[Yellow,Yellow,Yellow] slots=[I:c15 E E E L L L L] cars[b38 g46 d0 m0 p1 e0 x2] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 3,
+      "action": "tap",
+      "detail": "c19 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=550[Green,Green,Green] slots=[I:c19 E E E L L L L] cars[b37 g46 d0 m0 p1 e0 x3] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 4,
+      "action": "tap",
+      "detail": "c9 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=544[Brown,Brown,Brown] slots=[I:c9 E E E L L L L] cars[b36 g46 d0 m0 p1 e0 x4] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 5,
+      "action": "tap",
+      "detail": "c26 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=540[Blue,Blue,Blue] slots=[I:c26 E E E L L L L] cars[b35 g46 d0 m0 p1 e0 x5] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 6,
+      "action": "tap",
+      "detail": "c24 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=536[Red,Red,Red] slots=[I:c24 E E E L L L L] cars[b34 g46 d0 m0 p1 e0 x6] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 7,
+      "action": "tap",
+      "detail": "c22 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=530[Purple,Purple,Purple] slots=[I:c22 E E E L L L L] cars[b33 g46 d0 m0 p1 e0 x7] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 8,
+      "action": "tap",
+      "detail": "c32 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=524[Yellow,Yellow,Yellow] slots=[I:c32 E E E L L L L] cars[b32 g46 d0 m0 p1 e0 x8] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 9,
+      "action": "tap",
+      "detail": "c31 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=518[Pink,Pink,Pink] slots=[I:c31 E E E L L L L] cars[b31 g46 d0 m0 p1 e0 x9] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 10,
+      "action": "tap",
+      "detail": "c23 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=514[Pink,Pink,Pink] slots=[I:c23 E E E L L L L] cars[b30 g46 d0 m0 p1 e0 x10] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 11,
+      "action": "tap",
+      "detail": "c20 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=510[Purple,Purple,Purple] slots=[I:c20 E E E L L L L] cars[b29 g46 d0 m0 p1 e0 x11] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 12,
+      "action": "tap",
+      "detail": "c18 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=506[Yellow,Yellow,Yellow] slots=[I:c18 E E E L L L L] cars[b28 g46 d0 m0 p1 e0 x12] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 13,
+      "action": "tap",
+      "detail": "c33 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=502[White,White,White] slots=[I:c33 E E E L L L L] cars[b27 g46 d0 m0 p1 e0 x13] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 14,
+      "action": "tap",
+      "detail": "c37 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=492[Blue,Blue,Blue] slots=[I:c37 E E E L L L L] cars[b26 g46 d0 m0 p1 e0 x14] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 15,
+      "action": "tap",
+      "detail": "c30 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=488[Blue,Blue,Blue] slots=[I:c30 E E E L L L L] cars[b25 g46 d0 m0 p1 e0 x15] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 16,
+      "action": "tap",
+      "detail": "c29 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=484[Yellow,Yellow,Yellow] slots=[I:c29 E E E L L L L] cars[b24 g46 d0 m0 p1 e0 x16] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 17,
+      "action": "tap",
+      "detail": "c27 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=480[Purple,Purple,Purple] slots=[I:c27 E E E L L L L] cars[b23 g46 d0 m0 p1 e0 x17] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 18,
+      "action": "tap",
+      "detail": "c25 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=476[Blue,Blue,Blue] slots=[I:c25 E E E L L L L] cars[b22 g46 d0 m0 p1 e0 x18] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 19,
+      "action": "tap",
+      "detail": "c5 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=472[Purple,Purple,Purple] slots=[I:c5 E E E L L L L] cars[b21 g46 d0 m0 p1 e0 x19] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 20,
+      "action": "tap",
+      "detail": "c40 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=468[Yellow,Yellow,Yellow] slots=[I:c40 E E E L L L L] cars[b20 g46 d0 m0 p1 e0 x20] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 21,
+      "action": "tap",
+      "detail": "c6 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=462[Yellow,Yellow,Yellow] slots=[I:c6 E E E L L L L] cars[b19 g46 d0 m0 p1 e0 x21] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 22,
+      "action": "tap",
+      "detail": "c38 -> slot 1 (匹配队首(安全))",
+      "snapshot": "q=458[Blue,Blue,Blue] slots=[I:c6 I:c38 E E L L L L] cars[b18 g46 d0 m0 p2 e0 x21] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 23,
+      "action": "tap",
+      "detail": "c11 -> slot 1 (匹配队首(安全))",
+      "snapshot": "q=448[Brown,Brown,Brown] slots=[I:c6 I:c11 E E L L L L] cars[b17 g46 d0 m0 p2 e0 x22] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 24,
+      "action": "tap",
+      "detail": "c21 -> slot 1 (匹配队首(安全))",
+      "snapshot": "q=442[White,White,White] slots=[I:c6 I:c21 E E L L L L] cars[b16 g46 d0 m0 p2 e0 x23] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 25,
+      "action": "tap",
+      "detail": "c2 -> slot 1 (匹配队首(安全))",
+      "snapshot": "q=438[Purple,Purple,Purple] slots=[I:c6 I:c2 E E L L L L] cars[b15 g46 d0 m0 p2 e0 x24] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 26,
+      "action": "tap",
+      "detail": "c3 -> slot 1 (匹配队首(安全))",
+      "snapshot": "q=434[Green,Green,Green] slots=[I:c6 I:c3 E E L L L L] cars[b14 g46 d0 m0 p2 e0 x25] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 27,
+      "action": "tap",
+      "detail": "c39 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=424[White,White,White] slots=[I:c39 E E E L L L L] cars[b13 g46 d0 m0 p1 e0 x27] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 28,
+      "action": "tap",
+      "detail": "c36 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=420[Blue,Blue,Blue] slots=[I:c36 E E E L L L L] cars[b12 g46 d0 m0 p1 e0 x28] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 29,
+      "action": "tap",
+      "detail": "c17 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=416[Green,Green,Green] slots=[I:c17 E E E L L L L] cars[b11 g46 d0 m0 p1 e0 x29] garages=g0(q16),g1(q16),g2(q14)"
+    },
+    {
+      "step": 30,
+      "action": "tap",
+      "detail": "g1_0 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=412[White,White,White] slots=[I:g1_0 E E E L L L L] cars[b11 g45 d0 m0 p1 e0 x30] garages=g0(q16),g1(q15),g2(q14)"
+    },
+    {
+      "step": 31,
+      "action": "sort",
+      "detail": "len=406 (重排队列以匹配已停车)",
+      "snapshot": "q=406[White,White,White] slots=[I:g1_0 E E E L L L L] cars[b12 g44 d0 m0 p1 e0 x30] garages=g0(q16),g1(q14),g2(q14)"
+    },
+    {
+      "step": 32,
+      "action": "refresh",
+      "detail": "changes=7 (队首同色车被挡，尝试刷新)",
+      "snapshot": "q=402[Purple,Purple,Purple] slots=[E E E E L L L L] cars[b12 g44 d0 m0 p0 e0 x31] garages=g0(q16),g1(q14),g2(q14)"
+    },
+    {
+      "step": 33,
+      "action": "refresh",
+      "detail": "changes=10 (队首同色车被挡，尝试刷新)",
+      "snapshot": "q=402[Purple,Purple,Purple] slots=[E E E E L L L L] cars[b12 g44 d0 m0 p0 e0 x31] garages=g0(q16),g1(q14),g2(q14)"
+    },
+    {
+      "step": 34,
+      "action": "refresh",
+      "detail": "changes=9 (队首同色车被挡，尝试刷新)",
+      "snapshot": "q=402[Purple,Purple,Purple] slots=[E E E E L L L L] cars[b12 g44 d0 m0 p0 e0 x31] garages=g0(q16),g1(q14),g2(q14)"
+    },
+    {
+      "step": 35,
+      "action": "helicopter",
+      "detail": "c34 -> VIP (队首同色车用直升机投放 VIP)",
+      "snapshot": "q=402[Purple,Purple,Purple] slots=[E E E E L L L I:c34] cars[b11 g44 d0 m0 p1 e0 x31] garages=g0(q16),g1(q14),g2(q14)"
+    },
+    {
+      "step": 36,
+      "action": "tap",
+      "detail": "c14 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=398[Brown,Brown,Brown] slots=[I:c14 E E E L L L L] cars[b10 g44 d0 m0 p1 e0 x32] garages=g0(q16),g1(q14),g2(q14)"
+    },
+    {
+      "step": 37,
+      "action": "tap",
+      "detail": "c7 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=392[Yellow,Yellow,Yellow] slots=[I:c7 E E E L L L L] cars[b9 g44 d0 m0 p1 e0 x33] garages=g0(q16),g1(q14),g2(q14)"
+    },
+    {
+      "step": 38,
+      "action": "helicopter",
+      "detail": "c1 -> VIP (队首同色车用直升机投放 VIP)",
+      "snapshot": "q=388[Yellow,Yellow,Yellow] slots=[E E E E L L L I:c1] cars[b8 g44 d0 m0 p1 e0 x34] garages=g0(q16),g1(q14),g2(q14)"
+    },
+    {
+      "step": 39,
+      "action": "helicopter",
+      "detail": "c12 -> VIP (队首同色车用直升机投放 VIP)",
+      "snapshot": "q=382[Yellow,Yellow,Yellow] slots=[E E E E L L L I:c12] cars[b7 g44 d0 m0 p1 e0 x35] garages=g0(q16),g1(q14),g2(q14)"
+    },
+    {
+      "step": 40,
+      "action": "tap",
+      "detail": "g1_1 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=378[Pink,Pink,Pink] slots=[I:g1_1 E E E L L L L] cars[b6 g44 d0 m0 p1 e0 x36] garages=g0(q16),g1(q14),g2(q14)"
+    },
+    {
+      "step": 41,
+      "action": "tap",
+      "detail": "c4 -> slot 1 (匹配队首(安全))",
+      "snapshot": "q=374[Green,Green,Green] slots=[I:g1_1 I:c4 E E L L L L] cars[b6 g43 d0 m0 p2 e0 x36] garages=g0(q15),g1(q14),g2(q14)"
+    },
+    {
+      "step": 42,
+      "action": "tap",
+      "detail": "g0_0 -> slot 1 (匹配队首(安全))",
+      "snapshot": "q=368[Yellow,Yellow,Yellow] slots=[I:g1_1 I:g0_0 E E L L L L] cars[b5 g43 d0 m0 p2 e0 x37] garages=g0(q15),g1(q14),g2(q14)"
+    },
+    {
+      "step": 43,
+      "action": "sort",
+      "detail": "len=364 (重排队列以匹配已停车)",
+      "snapshot": "q=364[Yellow,Yellow,Yellow] slots=[I:g1_1 I:g0_0 E E L L L L] cars[b6 g42 d0 m0 p2 e0 x37] garages=g0(q14),g1(q14),g2(q14)"
+    },
+    {
+      "step": 44,
+      "action": "helicopter",
+      "detail": "c8 -> VIP (队首同色车用直升机投放 VIP)",
+      "snapshot": "q=352[Red,Red,Red] slots=[E E E E L L L I:c8] cars[b5 g42 d0 m0 p1 e0 x39] garages=g0(q14),g1(q14),g2(q14)"
+    },
+    {
+      "step": 45,
+      "action": "helicopter",
+      "detail": "c10 -> VIP (队首同色车用直升机投放 VIP)",
+      "snapshot": "q=342[Red,Red,Red] slots=[E E E E L L L I:c10] cars[b4 g42 d0 m0 p1 e0 x40] garages=g0(q14),g1(q14),g2(q14)"
+    },
+    {
+      "step": 46,
+      "action": "helicopter",
+      "detail": "c35 -> VIP (队首同色车用直升机投放 VIP)",
+      "snapshot": "q=336[Yellow,Yellow,Yellow] slots=[E E E E L L L I:c35] cars[b3 g42 d0 m0 p1 e0 x41] garages=g0(q14),g1(q14),g2(q14)"
+    },
+    {
+      "step": 47,
+      "action": "tap",
+      "detail": "g0_1 -> slot 0 (挪开挡住车库的 board 车)",
+      "snapshot": "q=332[Yellow,Yellow,Yellow] slots=[I:g0_1 E E E L L L L] cars[b2 g42 d0 m0 p1 e0 x42] garages=g0(q14),g1(q14),g2(q14)"
+    },
+    {
+      "step": 48,
+      "action": "sort",
+      "detail": "len=332 (重排队列以匹配已停车)",
+      "snapshot": "q=332[Blue,Blue,Blue] slots=[I:g0_1 E E E L L L L] cars[b3 g41 d0 m0 p1 e0 x42] garages=g0(q13),g1(q14),g2(q14)"
+    },
+    {
+      "step": 49,
+      "action": "tap",
+      "detail": "g0_2 -> slot 0 (挪开挡住车库的 board 车)",
+      "snapshot": "q=328[Yellow,Yellow,Yellow] slots=[I:g0_2 E E E L L L L] cars[b2 g41 d0 m0 p1 e0 x43] garages=g0(q13),g1(q14),g2(q14)"
+    },
+    {
+      "step": 50,
+      "action": "tap",
+      "detail": "g0_3 -> slot 1 (挪开挡住车库的 board 车)",
+      "snapshot": "q=328[Yellow,Yellow,Yellow] slots=[I:g0_2 I:g0_3 E E L L L L] cars[b2 g40 d0 m0 p2 e0 x43] garages=g0(q12),g1(q14),g2(q14)"
+    },
+    {
+      "step": 51,
+      "action": "tap",
+      "detail": "g0_4 -> slot 2 (匹配队首(安全))",
+      "snapshot": "q=328[Yellow,Yellow,Yellow] slots=[I:g0_2 I:g0_3 I:g0_4 E L L L L] cars[b2 g39 d0 m0 p3 e0 x43] garages=g0(q11),g1(q14),g2(q14)"
+    },
+    {
+      "step": 52,
+      "action": "tap",
+      "detail": "g0_5 -> slot 0 (挪开挡住车库的 board 车)",
+      "snapshot": "q=312[Blue,Blue,Blue] slots=[I:g0_5 I:g0_3 E E L L L L] cars[b2 g38 d0 m0 p2 e0 x45] garages=g0(q10),g1(q14),g2(q14)"
+    },
+    {
+      "step": 53,
+      "action": "tap",
+      "detail": "g0_6 -> slot 2 (挪开挡住车库的 board 车)",
+      "snapshot": "q=312[Blue,Blue,Blue] slots=[I:g0_5 I:g0_3 I:g0_6 E L L L L] cars[b2 g37 d0 m0 p3 e0 x45] garages=g0(q9),g1(q14),g2(q14)"
+    },
+    {
+      "step": 54,
+      "action": "unlock",
+      "detail": "share slot 4",
+      "snapshot": "q=312[Blue,Blue,Blue] slots=[I:g0_5 I:g0_3 I:g0_6 E E L L L] cars[b3 g36 d0 m0 p3 e0 x45] garages=g0(q8),g1(q14),g2(q14)"
+    },
+    {
+      "step": 55,
+      "action": "tap",
+      "detail": "g0_7 -> slot 3 (匹配队首(安全))",
+      "snapshot": "q=312[Blue,Blue,Blue] slots=[I:g0_5 I:g0_3 I:g0_6 I:g0_7 E L L L] cars[b2 g36 d0 m0 p4 e0 x45] garages=g0(q8),g1(q14),g2(q14)"
+    },
+    {
+      "step": 56,
+      "action": "tap",
+      "detail": "g0_8 -> slot 0 (挪开挡住车库的 board 车)",
+      "snapshot": "q=294[Yellow,Yellow,Yellow] slots=[I:g0_8 E E I:g0_7 E L L L] cars[b2 g35 d0 m0 p2 e0 x48] garages=g0(q7),g1(q14),g2(q14)"
+    },
+    {
+      "step": 57,
+      "action": "tap",
+      "detail": "g0_9 -> slot 1 (匹配队首(安全))",
+      "snapshot": "q=294[Yellow,Yellow,Yellow] slots=[I:g0_8 I:g0_9 E I:g0_7 E L L L] cars[b2 g34 d0 m0 p3 e0 x48] garages=g0(q6),g1(q14),g2(q14)"
+    },
+    {
+      "step": 58,
+      "action": "tap",
+      "detail": "g0_10 -> slot 0 (挪开挡住车库的 board 车)",
+      "snapshot": "q=272[Blue,Blue,Blue] slots=[I:g0_10 E E E E L L L] cars[b2 g33 d0 m0 p1 e0 x51] garages=g0(q5),g1(q14),g2(q14)"
+    },
+    {
+      "step": 59,
+      "action": "tap",
+      "detail": "g0_11 -> slot 1 (挪开挡住车库的 board 车)",
+      "snapshot": "q=272[Blue,Blue,Blue] slots=[I:g0_10 I:g0_11 E E E L L L] cars[b2 g32 d0 m0 p2 e0 x51] garages=g0(q4),g1(q14),g2(q14)"
+    },
+    {
+      "step": 60,
+      "action": "tap",
+      "detail": "g0_12 -> slot 2 (挪开挡住车库的 board 车)",
+      "snapshot": "q=272[Blue,Blue,Blue] slots=[I:g0_10 I:g0_11 I:g0_12 E E L L L] cars[b2 g31 d0 m0 p3 e0 x51] garages=g0(q3),g1(q14),g2(q14)"
+    },
+    {
+      "step": 61,
+      "action": "tap",
+      "detail": "g0_13 -> slot 3 (匹配队首(安全))",
+      "snapshot": "q=272[Blue,Blue,Blue] slots=[I:g0_10 I:g0_11 I:g0_12 I:g0_13 E L L L] cars[b2 g30 d0 m0 p4 e0 x51] garages=g0(q2),g1(q14),g2(q14)"
+    },
+    {
+      "step": 62,
+      "action": "tap",
+      "detail": "g0_14 -> slot 0 (挪开挡住车库的 board 车)",
+      "snapshot": "q=258[Yellow,Yellow,Yellow] slots=[I:g0_14 E I:g0_12 I:g0_13 E L L L] cars[b2 g29 d0 m0 p3 e0 x53] garages=g0(q1),g1(q14),g2(q14)"
+    },
+    {
+      "step": 63,
+      "action": "tap",
+      "detail": "g0_15 -> slot 1 (匹配队首(安全))",
+      "snapshot": "q=258[Yellow,Yellow,Yellow] slots=[I:g0_14 I:g0_15 I:g0_12 I:g0_13 E L L L] cars[b2 g28 d0 m0 p4 e0 x53] garages=g0(q0),g1(q14),g2(q14)"
+    },
+    {
+      "step": 64,
+      "action": "tap",
+      "detail": "c0 -> slot 0 (兜底挪车)",
+      "snapshot": "q=238[Blue,Blue,Blue] slots=[I:c0 I:g0_15 E E E L L L] cars[b2 g27 d0 m0 p2 e0 x56] garages=g0(q0),g1(q13),g2(q14)"
+    },
+    {
+      "step": 65,
+      "action": "tap",
+      "detail": "g1_2 -> slot 2 (兜底挪车)",
+      "snapshot": "q=238[Blue,Blue,Blue] slots=[I:c0 I:g0_15 I:g1_2 E E L L L] cars[b1 g27 d0 m0 p3 e0 x56] garages=g0(q0),g1(q13),g2(q14)"
+    },
+    {
+      "step": 66,
+      "action": "tap",
+      "detail": "g1_3 -> slot 3 (兜底挪车)",
+      "snapshot": "q=238[Blue,Blue,Blue] slots=[I:c0 I:g0_15 I:g1_2 I:g1_3 E L L L] cars[b1 g26 d0 m0 p4 e0 x56] garages=g0(q0),g1(q12),g2(q14)"
+    },
+    {
+      "step": 67,
+      "action": "unlock",
+      "detail": "ad slot 5",
+      "snapshot": "q=238[Blue,Blue,Blue] slots=[I:c0 I:g0_15 I:g1_2 I:g1_3 E E L L] cars[b2 g25 d0 m0 p4 e0 x56] garages=g0(q0),g1(q11),g2(q14)"
+    },
+    {
+      "step": 68,
+      "action": "tap",
+      "detail": "g1_4 -> slot 4 (匹配队首(安全))",
+      "snapshot": "q=238[Blue,Blue,Blue] slots=[I:c0 I:g0_15 I:g1_2 I:g1_3 I:g1_4 E L L] cars[b1 g25 d0 m0 p5 e0 x56] garages=g0(q0),g1(q11),g2(q14)"
+    },
+    {
+      "step": 69,
+      "action": "tap",
+      "detail": "g1_5 -> slot 1 (匹配队首(安全))",
+      "snapshot": "q=230[Yellow,Yellow,Yellow] slots=[I:c0 I:g1_5 I:g1_2 I:g1_3 I:g1_4 E L L] cars[b1 g24 d0 m0 p5 e0 x57] garages=g0(q0),g1(q10),g2(q14)"
+    },
+    {
+      "step": 70,
+      "action": "tap",
+      "detail": "g1_6 -> slot 0 (挪开挡住车库的 board 车)",
+      "snapshot": "q=218[White,White,White] slots=[I:g1_6 E I:g1_2 I:g1_3 I:g1_4 E L L] cars[b1 g23 d0 m0 p4 e0 x59] garages=g0(q0),g1(q9),g2(q14)"
+    },
+    {
+      "step": 71,
+      "action": "tap",
+      "detail": "g1_7 -> slot 1 (挪开挡住车库的 board 车)",
+      "snapshot": "q=218[White,White,White] slots=[I:g1_6 I:g1_7 I:g1_2 I:g1_3 I:g1_4 E L L] cars[b1 g22 d0 m0 p5 e0 x59] garages=g0(q0),g1(q8),g2(q14)"
+    },
+    {
+      "step": 72,
+      "action": "unlock",
+      "detail": "ad slot 6",
+      "snapshot": "q=218[White,White,White] slots=[I:g1_6 I:g1_7 I:g1_2 I:g1_3 I:g1_4 E E L] cars[b2 g21 d0 m0 p5 e0 x59] garages=g0(q0),g1(q7),g2(q14)"
+    },
+    {
+      "step": 73,
+      "action": "tap",
+      "detail": "g1_8 -> slot 5 (挪开挡住车库的 board 车)",
+      "snapshot": "q=218[White,White,White] slots=[I:g1_6 I:g1_7 I:g1_2 I:g1_3 I:g1_4 I:g1_8 E L] cars[b1 g21 d0 m0 p6 e0 x59] garages=g0(q0),g1(q7),g2(q14)"
+    },
+    {
+      "step": 74,
+      "action": "helicopter",
+      "detail": "c16 -> VIP (兜底直升机挪车)",
+      "snapshot": "q=218[White,White,White] slots=[I:g1_6 I:g1_7 I:g1_2 I:g1_3 I:g1_4 I:g1_8 E I:c16] cars[b1 g20 d0 m0 p7 e0 x59] garages=g0(q0),g1(q6),g2(q14)"
+    }
+  ],
+  "finalSnapshot": "q=218[White,White,White] slots=[I:g1_6 I:g1_7 I:g1_2 I:g1_3 I:g1_4 I:g1_8 E I:c16] cars[b1 g20 d0 m0 p7 e0 x59] garages=g0(q0),g1(q6),g2(q14)"
+}

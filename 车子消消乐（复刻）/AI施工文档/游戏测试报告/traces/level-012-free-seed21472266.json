@@ -1,0 +1,152 @@
+{
+  "levelId": 12,
+  "policy": "free",
+  "seed": 21472266,
+  "result": "fail",
+  "failReason": "no-car-no-slot",
+  "steps": 21,
+  "moves": 21,
+  "rolesBoarded": 88,
+  "totalRoles": 336,
+  "carsExited": 17,
+  "totalCars": 55,
+  "tools": {
+    "refresh": 0,
+    "sort": 0,
+    "helicopter": 0,
+    "revive": 0
+  },
+  "unlocks": {
+    "share": 0,
+    "ad": 0
+  },
+  "actions": [
+    {
+      "step": 0,
+      "action": "tap",
+      "detail": "c12 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=336[Green,Green,Green] slots=[I:c12 E E E L L L L] cars[b41 g13 d0 m0 p1 e0 x0] garages=g0(q13)"
+    },
+    {
+      "step": 1,
+      "action": "tap",
+      "detail": "c20 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=332[White,White,White] slots=[I:c20 E E E L L L L] cars[b40 g13 d0 m0 p1 e0 x1] garages=g0(q13)"
+    },
+    {
+      "step": 2,
+      "action": "tap",
+      "detail": "c41 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=328[White,White,Red] slots=[I:c41 E E E L L L L] cars[b39 g13 d0 m0 p1 e0 x2] garages=g0(q13)"
+    },
+    {
+      "step": 3,
+      "action": "tap",
+      "detail": "c16 -> slot 1 (匹配队首(安全))",
+      "snapshot": "q=326[Red,Red,Red] slots=[I:c41 I:c16 E E L L L L] cars[b38 g13 d0 m0 p2 e0 x2] garages=g0(q13)"
+    },
+    {
+      "step": 4,
+      "action": "tap",
+      "detail": "c26 -> slot 1 (匹配队首(安全))",
+      "snapshot": "q=320[Red,Red,Red] slots=[I:c41 I:c26 E E L L L L] cars[b37 g13 d0 m0 p2 e0 x3] garages=g0(q13)"
+    },
+    {
+      "step": 5,
+      "action": "tap",
+      "detail": "c17 -> slot 2 (匹配队首(安全))",
+      "snapshot": "q=316[Green,Green,Green] slots=[I:c41 I:c26 I:c17 E L L L L] cars[b36 g13 d0 m0 p3 e0 x3] garages=g0(q13)"
+    },
+    {
+      "step": 6,
+      "action": "tap",
+      "detail": "c14 -> slot 2 (匹配队首(安全))",
+      "snapshot": "q=312[Blue,Blue,Blue] slots=[I:c41 I:c26 I:c14 E L L L L] cars[b35 g13 d0 m0 p3 e0 x4] garages=g0(q13)"
+    },
+    {
+      "step": 7,
+      "action": "tap",
+      "detail": "c36 -> slot 2 (匹配队首(安全))",
+      "snapshot": "q=308[Blue,Blue,Green] slots=[I:c41 I:c26 I:c36 E L L L L] cars[b34 g13 d0 m0 p3 e0 x5] garages=g0(q13)"
+    },
+    {
+      "step": 8,
+      "action": "tap",
+      "detail": "c22 -> slot 3 (匹配队首(安全))",
+      "snapshot": "q=306[Green,Green,Green] slots=[I:c41 I:c26 I:c36 I:c22 L L L L] cars[b33 g13 d0 m0 p4 e0 x5] garages=g0(q13)"
+    },
+    {
+      "step": 9,
+      "action": "tap",
+      "detail": "c9 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=298[White,White,White] slots=[I:c9 I:c26 I:c36 E L L L L] cars[b32 g13 d0 m0 p3 e0 x7] garages=g0(q13)"
+    },
+    {
+      "step": 10,
+      "action": "tap",
+      "detail": "c19 -> slot 0 (匹配队首(安全))",
+      "snapshot": "q=292[White,White,White] slots=[I:c19 I:c26 I:c36 E L L L L] cars[b31 g13 d0 m0 p3 e0 x8] garages=g0(q13)"
+    },
+    {
+      "step": 11,
+      "action": "tap",
+      "detail": "c24 -> slot 3 (匹配队首(安全))",
+      "snapshot": "q=288[Green,Green,Green] slots=[I:c19 I:c26 I:c36 I:c24 L L L L] cars[b30 g13 d0 m0 p4 e0 x8] garages=g0(q13)"
+    },
+    {
+      "step": 12,
+      "action": "tap",
+      "detail": "c13 -> slot 2 (匹配队首(安全))",
+      "snapshot": "q=282[Blue,Blue,Blue] slots=[I:c19 I:c26 I:c13 E L L L L] cars[b29 g13 d0 m0 p3 e0 x10] garages=g0(q13)"
+    },
+    {
+      "step": 13,
+      "action": "tap",
+      "detail": "c28 -> slot 2 (匹配队首(安全))",
+      "snapshot": "q=278[Blue,Blue,Blue] slots=[I:c19 I:c26 I:c28 E L L L L] cars[b28 g13 d0 m0 p3 e0 x11] garages=g0(q13)"
+    },
+    {
+      "step": 14,
+      "action": "tap",
+      "detail": "c23 -> slot 2 (匹配队首(安全))",
+      "snapshot": "q=274[Pink,Pink,Pink] slots=[I:c19 I:c26 I:c23 E L L L L] cars[b27 g13 d0 m0 p3 e0 x12] garages=g0(q13)"
+    },
+    {
+      "step": 15,
+      "action": "tap",
+      "detail": "c5 -> slot 2 (匹配队首(安全))",
+      "snapshot": "q=270[Green,Green,Green] slots=[I:c19 I:c26 I:c5 E L L L L] cars[b26 g13 d0 m0 p3 e0 x13] garages=g0(q13)"
+    },
+    {
+      "step": 16,
+      "action": "tap",
+      "detail": "c21 -> slot 2 (匹配队首(安全))",
+      "snapshot": "q=266[Green,Green,Pink] slots=[I:c19 I:c26 I:c21 E L L L L] cars[b25 g13 d0 m0 p3 e0 x14] garages=g0(q13)"
+    },
+    {
+      "step": 17,
+      "action": "tap",
+      "detail": "c33 -> slot 3 (匹配队首(安全))",
+      "snapshot": "q=264[Pink,Pink,Pink] slots=[I:c19 I:c26 I:c21 I:c33 L L L L] cars[b24 g13 d0 m0 p4 e0 x14] garages=g0(q13)"
+    },
+    {
+      "step": 18,
+      "action": "tap",
+      "detail": "c37 -> slot 3 (匹配队首(安全))",
+      "snapshot": "q=260[Pink,Pink,Pink] slots=[I:c19 I:c26 I:c21 I:c37 L L L L] cars[b23 g13 d0 m0 p4 e0 x15] garages=g0(q13)"
+    },
+    {
+      "step": 19,
+      "action": "tap",
+      "detail": "c38 -> slot 3 (匹配队首(最后一格风险))",
+      "snapshot": "q=256[Pink,Pink,Red] slots=[I:c19 I:c26 I:c21 I:c38 L L L L] cars[b22 g13 d0 m0 p4 e0 x16] garages=g0(q13)"
+    },
+    {
+      "step": 20,
+      "action": "tap",
+      "detail": "c32 -> slot 1 (匹配队首(最后一格风险))",
+      "snapshot": "q=252[Red,Red,Red] slots=[I:c19 I:c32 I:c21 I:c38 L L L L] cars[b21 g13 d0 m0 p4 e0 x17] garages=g0(q13)"
+    }
+  ],
+  "finalSnapshot": "q=248[Blue,Blue,Blue] slots=[I:c19 I:c32 I:c21 I:c38 L L L L] cars[b21 g13 d0 m0 p4 e0 x17] garages=g0(q13)"
+}
